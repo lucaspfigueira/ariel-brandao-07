@@ -379,7 +379,7 @@ p{margin:0 0 1.05em}
 .urna-info{display:flex;gap:11px;align-items:flex-start;min-height:74px}
 .urna-info .ph{
   width:62px;height:78px;border:1.5px solid #666;background:#e7e4de;border-radius:2px;flex-shrink:0;
-  object-fit:cover;object-position:center 18%;
+  object-fit:cover;object-position:center 12%;
 }
 .urna-info .meta{font-size:.72rem;line-height:1.5;color:#111}
 .urna-info .meta b{display:block;font-size:.86rem;text-transform:uppercase;letter-spacing:.02em}
@@ -783,7 +783,7 @@ footer{background:#140A03;border-top:1px solid rgba(232,163,61,.2);padding:3rem 
               <i></i><i></i><i></i><i></i>
             </div>
             <div class="urna-info">
-              <img class="ph" id="urnaPhoto" src="assets/ariel-terno.jpg" alt="" style="visibility:hidden">
+              <img class="ph" id="urnaPhoto" src="assets/urna-foto.jpg" alt="" style="visibility:hidden">
               <div class="meta" id="urnaMeta"></div>
             </div>
             <div class="urna-hint">Aperte a tecla:<br>VERDE para CONFIRMAR este voto<br>LARANJA para REINICIAR este voto</div>
@@ -874,13 +874,13 @@ footer{background:#140A03;border-top:1px solid rgba(232,163,61,.2);padding:3rem 
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
         <div><b>WhatsApp</b><span id="waLabel">Fale direto com a campanha</span></div>
       </a>
-      <a class="contact-card rv" href="https://instagram.com/arielbrandao07" target="_blank" rel="noopener">
+      <a class="contact-card rv" href="https://instagram.com/arielbrandao7" target="_blank" rel="noopener">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
-        <div><b>Instagram</b><span>@arielbrandao07</span></div>
+        <div><b>Instagram</b><span>@arielbrandao7</span></div>
       </a>
-      <a class="contact-card rv" href="https://facebook.com/arielbrandao07" target="_blank" rel="noopener">
+      <a class="contact-card rv" href="https://facebook.com/arielbrandao7" target="_blank" rel="noopener">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H6v4h2v7h4v-7h3l1-4h-4V7.5A.5.5 0 0 1 12.5 7H15z"/></svg></div>
-        <div><b>Facebook</b><span>@arielbrandao07</span></div>
+        <div><b>Facebook</b><span>@arielbrandao7</span></div>
       </a>
       <a class="contact-card rv" id="mailCard" href="#">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
@@ -900,8 +900,8 @@ footer{background:#140A03;border-top:1px solid rgba(232,163,61,.2);padding:3rem 
     <div style="font-size:.8rem;font-weight:800;letter-spacing:.1em;color:var(--cream-dim)">PSDB · Federação PSDB / Cidadania</div>
 
     <div class="foot-social">
-      <a href="https://instagram.com/arielbrandao07" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-      <a href="https://facebook.com/arielbrandao07" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H6v4h2v7h4v-7h3l1-4h-4V7.5A.5.5 0 0 1 12.5 7H15z"/></svg></a>
+      <a href="https://instagram.com/arielbrandao7" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      <a href="https://facebook.com/arielbrandao7" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H6v4h2v7h4v-7h3l1-4h-4V7.5A.5.5 0 0 1 12.5 7H15z"/></svg></a>
       <a class="waFoot" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
     </div>
 
@@ -927,8 +927,8 @@ footer{background:#140A03;border-top:1px solid rgba(232,163,61,.2);padding:3rem 
    CONFIGURAÇÃO DA CAMPANHA — edite só este bloco
    ========================================================== */
 const CONFIG = {
-  whatsapp: "5551999999999",            // DDI+DDD+número, só dígitos
-  whatsappLabel: "(51) 99999-9999",     // como aparece no site
+  whatsapp: "5551982977456",            // DDI+DDD+número, só dígitos
+  whatsappLabel: "(51) 98297-7456",     // como aparece no site
   email: "contato@arielbrandao07.com.br",
   cnpj: "CNPJ: 68.504.340/0001-93",
   // Backend do formulário (opcional). Deixe null para enviar via WhatsApp.
@@ -1006,7 +1006,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); }
 
 /* ---------- urna ---------- */
 const NUMERO = '4507';
-const CANDIDATO = { nome:'ARIEL BRANDÃO', apelido:'MORTADELA', partido:'PSDB', foto:'assets/ariel-terno.jpg' };
+const CANDIDATO = { nome:'ARIEL BRANDÃO', apelido:'MORTADELA', partido:'PSDB', foto:'assets/urna-foto.jpg' };
 let buffer = '';
 const digitEls = document.querySelectorAll('#digits i');
 const urnaMeta = document.getElementById('urnaMeta');
