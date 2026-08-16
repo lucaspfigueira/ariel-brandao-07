@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ariel Brandão 4507 — Agora é Sério, Mortadela | Deputado Federal</title>
+<meta name="description" content="Ariel Brandão, o Palhaço Mortadela. 26 anos de trabalho, arte e dedicação ao público. Candidato a Deputado Federal — 4507. #ÉUsGuri">
+<meta name="theme-color" content="#2B1608">
+<meta name="author" content="Ariel Brandão">
+<link rel="canonical" href="https://www.arielbrandao07.com.br/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Agora é Sério, Mortadela — Ariel Brandão 4507">
+<meta property="og:description" content="26 anos de trabalho, experiência e dedicação ao público. Deputado Federal 4507. #ÉUsGuri">
+<meta property="og:image" content="assets/selo.jpg">
+<meta property="og:url" content="https://www.arielbrandao07.com.br/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/selo.jpg">
+<link rel="apple-touch-icon" href="assets/selo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --brown-900:#1B0E05;
+  --brown-800:#2B1608;
+  --brown-700:#3E2010;
+  --brown-600:#5A2F13;
+  --brown-500:#8A4A18;
+  --brown-400:#A75B1C;
+  --gold-100:#FBE7BE;
+  --gold-200:#F5CE86;
+  --gold-300:#E8A33D;
+  --gold-400:#D6862A;
+  --gold-500:#B96A1E;
+  --cream:#FBF3E8;
+  --cream-dim:#E4D2BD;
+  --ok:#2FA463;
+  --radius:18px;
+  --maxw:1180px;
+  --shadow-lg:0 24px 60px rgba(0,0,0,.45);
+  --shadow-md:0 12px 30px rgba(0,0,0,.32);
+  --ease:cubic-bezier(.22,.9,.3,1);
+  --display:'Anton','Archivo Black','Impact','Haettenschweiler','Arial Narrow Bold',sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color:var(--cream);
+  background:var(--brown-800);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+::selection{background:var(--gold-300);color:var(--brown-900)}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+section{position:relative}
+
+/* ============ TYPO ============ */
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.08;letter-spacing:-.01em}
+h2.sec-title{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem,5.4vw,3.4rem);
+  text-transform:uppercase;letter-spacing:.005em;
+}
+.gold-text{
+  background:linear-gradient(175deg,#FFF3D6 0%,var(--gold-200) 26%,var(--gold-300) 52%,var(--gold-500) 78%,#8E4E14 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(0,0,0,.35));
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:.74rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold-200);margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:30px;height:2px;background:linear-gradient(90deg,var(--gold-300),transparent)}
+p{margin:0 0 1.05em}
+.lead{font-size:1.06rem;color:var(--cream-dim)}
+
+/* ============ NAV ============ */
+.nav{
+  position:fixed;inset:0 0 auto 0;z-index:100;
+  transition:background .35s var(--ease),box-shadow .35s var(--ease),backdrop-filter .35s;
+  padding:.55rem 0;
+}
+.nav.scrolled{
+  background:rgba(27,14,5,.92);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 rgba(232,163,61,.22),0 10px 30px rgba(0,0,0,.4);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.65rem;flex-shrink:0}
+.brand img{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold-400);object-fit:cover}
+.brand-txt{display:flex;flex-direction:column;line-height:1}
+.brand-txt b{font-family:var(--display);font-weight:400;font-size:1.02rem;letter-spacing:.02em;text-transform:uppercase}
+.brand-txt span{font-size:.6rem;font-weight:800;letter-spacing:.2em;color:var(--gold-300)}
+.nav-links{display:flex;align-items:center;gap:.15rem}
+.nav-links a{
+  padding:.5rem .72rem;border-radius:99px;font-size:.83rem;font-weight:700;
+  color:var(--cream-dim);transition:color .2s,background .2s;white-space:nowrap;
+}
+.nav-links a:hover{color:var(--gold-200);background:rgba(232,163,61,.1)}
+.nav-cta{
+  margin-left:.5rem;padding:.62rem 1.15rem !important;
+  background:linear-gradient(160deg,var(--gold-200),var(--gold-400));
+  color:var(--brown-900) !important;font-weight:900 !important;font-size:.82rem !important;
+  box-shadow:0 6px 18px rgba(214,134,42,.35);
+}
+.nav-cta:hover{filter:brightness(1.08);background:linear-gradient(160deg,var(--gold-200),var(--gold-400)) !important}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.5rem;width:44px;height:44px}
+.burger span{display:block;height:2.5px;width:24px;background:var(--gold-200);border-radius:2px;margin:5px auto;transition:transform .3s var(--ease),opacity .2s}
+.nav.open .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+@media(max-width:940px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:rgba(27,14,5,.985);backdrop-filter:blur(14px);
+    border-top:1px solid rgba(232,163,61,.2);
+    padding:.6rem 1.2rem 1.4rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .4s var(--ease),opacity .25s;
+  }
+  .nav.open .nav-links{max-height:80vh;opacity:1;pointer-events:auto}
+  .nav-links a{padding:.85rem .4rem;font-size:1rem;border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav-cta{margin:.9rem 0 0;text-align:center;border-bottom:0 !important}
+}
+
+/* ============ HERO ============ */
+.hero{
+  min-height:100svh;display:flex;align-items:center;
+  padding:120px 0 70px;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 78% 18%,rgba(200,116,38,.55) 0%,rgba(120,62,20,.25) 40%,transparent 70%),
+    radial-gradient(90% 70% at 10% 90%,rgba(90,47,19,.6) 0%,transparent 62%),
+    linear-gradient(165deg,#4A2611 0%,#2B1608 45%,#190D04 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:4px 4px;opacity:.5;mix-blend-mode:overlay;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(2.7rem,7.6vw,5.4rem);line-height:.92;margin-bottom:.28em;
+}
+.hero h1 .l2{display:block}
+.hero-sub{
+  font-size:clamp(1rem,2.1vw,1.22rem);color:var(--cream-dim);
+  max-width:34ch;margin-bottom:1.6rem;font-weight:500;
+}
+.hero-num{
+  display:inline-flex;align-items:center;gap:.85rem;
+  border:1.5px solid rgba(232,163,61,.42);border-radius:16px;
+  padding:.6rem 1.1rem .6rem .95rem;margin-bottom:1.7rem;
+  background:rgba(27,14,5,.4);backdrop-filter:blur(6px);
+}
+.hero-num small{
+  display:block;font-size:.63rem;font-weight:900;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--gold-200);line-height:1.5;
+}
+.hero-num b{font-family:var(--display);font-weight:400;font-size:2.5rem;line-height:.9;letter-spacing:.02em}
+.hero-tag{
+  font-family:var(--display);font-size:1.35rem;color:var(--gold-200);
+  letter-spacing:.04em;margin-left:.2rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.4rem}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  padding:.95rem 1.7rem;border-radius:99px;border:0;cursor:pointer;
+  font-weight:900;font-size:.92rem;letter-spacing:.01em;
+  transition:transform .2s var(--ease),box-shadow .25s,filter .2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-gold{
+  background:linear-gradient(160deg,#FFE9BC,var(--gold-300) 45%,var(--gold-500));
+  color:var(--brown-900);box-shadow:0 10px 28px rgba(214,134,42,.4);
+}
+.btn-gold:hover{box-shadow:0 16px 38px rgba(214,134,42,.5);filter:brightness(1.05)}
+.btn-ghost{background:rgba(251,243,232,.07);color:var(--cream);border:1.5px solid rgba(232,163,61,.45)}
+.btn-ghost:hover{background:rgba(232,163,61,.16);border-color:var(--gold-300)}
+.btn-wa{background:#25D366;color:#05331A;box-shadow:0 10px 28px rgba(37,211,102,.3)}
+
+.hero-art{position:relative;display:flex;justify-content:center}
+.selo{
+  width:min(100%,460px);aspect-ratio:1;border-radius:50%;object-fit:cover;
+  box-shadow:0 0 0 3px rgba(232,163,61,.5),0 30px 70px rgba(0,0,0,.6);
+  animation:floaty 7s ease-in-out infinite;
+}
+.selo-glow{
+  position:absolute;inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:min(112%,520px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,163,61,.4) 0%,transparent 62%);
+  filter:blur(28px);z-index:-1;animation:pulse 5s ease-in-out infinite;
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes pulse{0%,100%{opacity:.65}50%{opacity:1}}
+
+.scroll-hint{
+  position:absolute;bottom:22px;left:50%;transform:translateX(-50%);
+  font-size:.66rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;
+  color:rgba(251,243,232,.5);display:flex;flex-direction:column;align-items:center;gap:.5rem;z-index:3;
+}
+.scroll-hint::after{content:"";width:1.5px;height:34px;background:linear-gradient(var(--gold-300),transparent);animation:drop 2s infinite}
+@keyframes drop{0%{opacity:0;transform:scaleY(.3)}50%{opacity:1}100%{opacity:0;transform:scaleY(1)}}
+
+@media(max-width:900px){
+  .hero{padding:104px 0 80px;min-height:auto}
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem;text-align:center}
+  .hero-sub{max-width:none;margin-left:auto;margin-right:auto}
+  .hero-cta{justify-content:center}
+  .hero-art{order:-1}
+  .selo{width:min(78%,320px)}
+  .scroll-hint{display:none}
+}
+
+/* ============ STATS ============ */
+.stats{background:linear-gradient(180deg,#190D04,#221207);border-block:1px solid rgba(232,163,61,.18);padding:2.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat b{
+  display:block;font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem,5vw,3rem);line-height:1;margin-bottom:.25rem;
+}
+.stat span{font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--cream-dim);display:block;max-width:16ch;margin:0 auto}
+@media(max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:1.8rem 1rem}}
+
+/* ============ GENERIC SECTION ============ */
+.sec{padding:clamp(4rem,9vw,6.5rem) 0}
+.sec-alt{background:linear-gradient(180deg,#221207 0%,#2E1809 100%)}
+.sec-dark{background:#190D04}
+
+/* ============ QUEM É ============ */
+.bio-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.bio-photos{position:relative}
+.bio-photos .main{
+  border-radius:var(--radius);border:2px solid rgba(232,163,61,.35);
+  box-shadow:var(--shadow-lg);width:100%;object-fit:cover;aspect-ratio:4/5;
+  background:#3E2010;
+}
+.bio-photos .badge{
+  position:absolute;right:-14px;bottom:-14px;
+  background:linear-gradient(150deg,var(--gold-200),var(--gold-400));
+  color:var(--brown-900);border-radius:14px;padding:.75rem 1rem;
+  font-family:var(--display);font-size:1.5rem;line-height:.95;text-align:center;
+  box-shadow:var(--shadow-md);
+}
+.bio-photos .badge small{display:block;font-family:'Montserrat';font-size:.55rem;font-weight:900;letter-spacing:.16em;margin-top:.2rem}
+.bio-card{
+  background:rgba(251,243,232,.045);border:1px solid rgba(232,163,61,.2);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;margin-top:1.6rem;
+}
+.bio-card h4{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-300);margin-bottom:.7rem}
+.bio-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.bio-list li{display:flex;gap:.6rem;font-size:.92rem;color:var(--cream-dim)}
+.bio-list li b{color:var(--cream);font-weight:800;min-width:98px;flex-shrink:0}
+@media(max-width:860px){.bio-grid{grid-template-columns:1fr;gap:2.6rem}.bio-photos{max-width:340px;margin:0 auto}}
+
+/* ============ TIMELINE ============ */
+.tl{position:relative;margin-top:3rem;padding-left:0}
+.tl::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--gold-300),rgba(232,163,61,.15));
+}
+.tl-item{position:relative;padding:0 0 2rem 3rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-dot{
+  position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;
+  background:var(--brown-800);border:2.5px solid var(--gold-300);
+  display:grid;place-items:center;
+}
+.tl-dot::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold-300)}
+.tl-year{font-family:var(--display);font-size:1.28rem;color:var(--gold-200);line-height:1;margin-bottom:.3rem}
+.tl-item p{margin:0;color:var(--cream-dim);font-size:.95rem}
+.tl-item strong{color:var(--cream)}
+
+/* ============ CARDS GRID ============ */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem;margin-top:2.6rem}
+.card{
+  background:linear-gradient(165deg,rgba(251,243,232,.075),rgba(251,243,232,.025));
+  border:1px solid rgba(232,163,61,.22);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--gold-300),transparent);
+  transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(232,163,61,.55);box-shadow:var(--shadow-md)}
+.card:hover::before{transform:scaleX(1)}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(150deg,rgba(232,163,61,.28),rgba(232,163,61,.08));
+  border:1px solid rgba(232,163,61,.32);margin-bottom:1rem;
+}
+.card .ico svg{width:23px;height:23px;stroke:var(--gold-200);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.06rem;font-weight:800;margin-bottom:.4rem;letter-spacing:0}
+.card p{font-size:.9rem;color:var(--cream-dim);margin:0}
+
+/* ============ VIDA PÚBLICA ============ */
+.pub-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.4rem);align-items:center;margin-top:2rem}
+.pub-photo{
+  border-radius:var(--radius);border:2px solid rgba(232,163,61,.35);
+  box-shadow:var(--shadow-lg);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;
+}
+@media(max-width:860px){.pub-grid{grid-template-columns:1fr}.pub-photo{max-width:340px;margin:0 auto}}
+
+/* ============ FEST / GALERIA ============ */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:.85rem;margin-top:2.4rem}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);gap:.6rem}.gal img{height:168px}}
+@media(max-width:420px){.gal figcaption{font-size:.68rem;padding:1.2rem .6rem .55rem}}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:14px;cursor:pointer;border:1px solid rgba(232,163,61,.22)}
+.gal img{width:100%;height:210px;object-fit:cover;transition:transform .55s var(--ease),filter .35s;filter:saturate(.92)}
+.gal figure:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.gal figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1.5rem .85rem .7rem;
+  background:linear-gradient(transparent,rgba(15,7,2,.9));
+  font-size:.76rem;font-weight:700;letter-spacing:.03em;
+}
+.gal figure.tall img{height:300px}
+
+.lightbox{
+  position:fixed;inset:0;z-index:200;background:rgba(12,6,2,.95);
+  display:none;align-items:center;justify-content:center;padding:24px;
+  backdrop-filter:blur(6px);
+}
+.lightbox.on{display:flex;animation:fade .25s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lightbox img{max-width:min(94vw,900px);max-height:86vh;border-radius:12px;box-shadow:var(--shadow-lg);width:auto}
+.lightbox .close{
+  position:absolute;top:18px;right:20px;width:46px;height:46px;border-radius:50%;
+  background:rgba(251,243,232,.12);border:1px solid rgba(232,163,61,.4);color:var(--cream);
+  font-size:1.5rem;cursor:pointer;line-height:1;
+}
+
+/* ============ URNA ============ */
+.urna-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.5rem);align-items:center;margin-top:2rem}
+.urna{
+  background:linear-gradient(160deg,#EDE9E2,#CFC9C0);
+  border-radius:20px;padding:18px;box-shadow:var(--shadow-lg),inset 0 1px 0 #fff;
+  max-width:430px;width:100%;margin:0 auto;color:#111;
+}
+.urna-screen{
+  background:#F7F7F2;border:2px solid #9A948B;border-radius:6px;
+  padding:12px 13px;min-height:186px;font-family:Arial,Helvetica,sans-serif;position:relative;
+}
+.urna-screen .ustop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.urna-screen .utitle{font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#111;line-height:1.3}
+.urna-screen .ujust{font-size:.55rem;font-weight:700;text-align:right;color:#333;line-height:1.25}
+.urna-digits{display:flex;gap:7px;margin:9px 0 12px}
+.urna-digits i{
+  width:34px;height:44px;border:2px solid #444;border-radius:3px;background:#fff;
+  font-style:normal;font-family:var(--display);font-size:1.7rem;
+  display:grid;place-items:center;color:#111;transition:border-color .2s,background .2s;
+}
+.urna-digits i.filled{border-color:#1b6b3a;background:#F1FBF4}
+.urna-info{display:flex;gap:11px;align-items:flex-start;min-height:74px}
+.urna-info .ph{
+  width:62px;height:78px;border:1.5px solid #666;background:#e7e4de;border-radius:2px;flex-shrink:0;
+  object-fit:cover;object-position:center 18%;
+}
+.urna-info .meta{font-size:.72rem;line-height:1.5;color:#111}
+.urna-info .meta b{display:block;font-size:.86rem;text-transform:uppercase;letter-spacing:.02em}
+.urna-info .meta span{color:#444}
+.urna-hint{font-size:.6rem;color:#555;margin-top:10px;line-height:1.45;border-top:1px dashed #b9b3aa;padding-top:7px}
+.urna-ok{
+  position:absolute;inset:0;background:#F7F7F2;display:none;
+  flex-direction:column;align-items:center;justify-content:center;gap:.4rem;border-radius:4px;
+}
+.urna-ok.on{display:flex;animation:fade .3s}
+.urna-ok b{font-family:var(--display);font-size:1.7rem;color:#1b6b3a;letter-spacing:.03em}
+.urna-ok span{font-size:.75rem;color:#333;font-weight:700}
+.urna-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.urna-pad button{
+  padding:.72rem 0;border-radius:5px;border:1px solid #7d766c;
+  background:linear-gradient(180deg,#fff,#DAD5CC);color:#111;
+  font-size:1.12rem;font-weight:800;cursor:pointer;transition:transform .08s,filter .15s;
+}
+.urna-pad button:hover{filter:brightness(1.06)}
+.urna-pad button:active{transform:scale(.95)}
+.urna-pad .zero{grid-column:2}
+.urna-actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.urna-actions button{padding:.72rem 0;border-radius:5px;border:0;font-size:.7rem;font-weight:900;letter-spacing:.05em;cursor:pointer;color:#111}
+.u-branco{background:#EDEAE4;border:1px solid #7d766c !important}
+.u-corrige{background:#E8892B;color:#fff !important}
+.u-confirma{background:#1FA75B;color:#fff !important}
+.urna-actions button:active{transform:scale(.96)}
+@media(max-width:860px){.urna-grid{grid-template-columns:1fr}}
+
+/* ============ FORM ============ */
+.form-wrap{
+  background:linear-gradient(160deg,rgba(232,163,61,.14),rgba(251,243,232,.03));
+  border:1px solid rgba(232,163,61,.3);border-radius:24px;
+  padding:clamp(1.7rem,4vw,2.8rem);margin-top:2.2rem;
+}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:flex;flex-direction:column;gap:.4rem}
+.field.full{grid-column:1/-1}
+.field label{font-size:.72rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-200)}
+.field input,.field select,.field textarea{
+  background:rgba(15,8,3,.5);border:1.5px solid rgba(232,163,61,.28);
+  border-radius:12px;padding:.85rem 1rem;color:var(--cream);
+  font-family:inherit;font-size:.95rem;transition:border-color .2s,background .2s;
+}
+.field input::placeholder,.field textarea::placeholder{color:rgba(228,210,189,.42)}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:0;border-color:var(--gold-300);background:rgba(15,8,3,.75);
+}
+.field select option{background:#2B1608;color:var(--cream)}
+.field textarea{resize:vertical;min-height:92px}
+.form-note{font-size:.74rem;color:rgba(228,210,189,.65);margin:1rem 0 0}
+.form-msg{display:none;margin-top:1rem;padding:.9rem 1.1rem;border-radius:12px;font-size:.9rem;font-weight:700}
+.form-msg.ok{display:block;background:rgba(47,164,99,.16);border:1px solid rgba(47,164,99,.5);color:#9FE8BE}
+.form-msg.err{display:block;background:rgba(220,70,50,.14);border:1px solid rgba(220,70,50,.45);color:#FFB6A8}
+@media(max-width:700px){.form-grid{grid-template-columns:1fr}}
+
+/* ============ CONTATO ============ */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:2.4rem}
+.contact-card{
+  display:flex;align-items:center;gap:.95rem;padding:1.15rem 1.3rem;
+  background:rgba(251,243,232,.05);border:1px solid rgba(232,163,61,.22);
+  border-radius:var(--radius);transition:transform .25s var(--ease),border-color .25s,background .25s;
+}
+.contact-card:hover{transform:translateY(-4px);border-color:var(--gold-300);background:rgba(232,163,61,.1)}
+.contact-card .ico{width:44px;height:44px;flex-shrink:0;margin:0}
+.contact-card>div:last-child{min-width:0}
+.contact-card b{display:block;font-size:.95rem}
+.contact-card span{font-size:.8rem;color:var(--cream-dim);display:block;overflow-wrap:anywhere}
+
+/* ============ FOOTER ============ */
+footer{background:#140A03;border-top:1px solid rgba(232,163,61,.2);padding:3rem 0 2rem;text-align:center}
+.foot-selo{width:96px;height:96px;border-radius:50%;margin:0 auto 1.2rem;border:2px solid var(--gold-400);object-fit:cover}
+.foot-slog{font-family:var(--display);font-size:1.5rem;letter-spacing:.02em;margin-bottom:.3rem}
+.foot-num{font-family:var(--display);font-size:2.6rem;line-height:1;margin:.4rem 0 1rem}
+.foot-social{display:flex;justify-content:center;gap:.7rem;margin:1.3rem 0}
+.foot-social a{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid rgba(232,163,61,.35);transition:background .25s,transform .25s,border-color .25s;
+}
+.foot-social a:hover{background:rgba(232,163,61,.18);transform:translateY(-3px);border-color:var(--gold-300)}
+.foot-social svg{width:20px;height:20px;stroke:var(--gold-200);fill:none;stroke-width:1.8}
+.legal{font-size:.7rem;color:rgba(228,210,189,.48);line-height:1.8;max-width:64ch;margin:1.4rem auto 0}
+.legal a{color:var(--gold-300)}
+
+/* ============ WHATSAPP FAB ============ */
+.fab{
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  width:58px;height:58px;border-radius:50%;background:#25D366;
+  display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.42);
+  transition:transform .25s var(--ease);
+}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;height:30px;fill:#fff}
+.fab::after{
+  content:"";position:absolute;inset:0;border-radius:50%;
+  border:2px solid #25D366;animation:ring 2.4s infinite;
+}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+@media(max-width:600px){.fab{width:52px;height:52px;right:14px;bottom:14px}.fab svg{width:27px;height:27px}}
+
+/* ============ REVEAL ============ */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .selo,.selo-glow,.fab::after,.scroll-hint::after{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand">
+      <img src="assets/selo.jpg" alt="Selo da campanha Ariel Brandão 4507">
+      <span class="brand-txt">
+        <b>Ariel Brandão</b>
+        <span>Deputado Federal · 4507</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navlinks">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navlinks">
+      <a href="#quem-e">Quem é</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#fest">Mortadela Fest</a>
+      <a href="#votar">Como votar</a>
+      <a href="#contato">Contato</a>
+      <a href="#some-se" class="nav-cta">Some-se</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">26 anos de trabalho e dedicação ao público</span>
+      <h1>
+        <span class="gold-text">Agora é sério,</span>
+        <span class="l2 gold-text">Mortadela</span>
+      </h1>
+      <p class="hero-sub">Ariel Brandão é empresário e artista, conhecido pelo personagem <b>Palhaço Mortadela</b>. Agora, leva para Brasília a mesma entrega que sempre teve com o povo.</p>
+
+      <div class="hero-num">
+        <div>
+          <small>Deputado Federal</small>
+          <b class="gold-text">4507</b>
+        </div>
+        <span class="hero-tag">#ÉUsGuri</span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#projetos" class="btn btn-gold">Conheça os projetos</a>
+        <a href="#some-se" class="btn btn-ghost">Some-se à campanha</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="selo-glow"></div>
+      <img class="selo" src="assets/selo.jpg" alt="Ariel Brandão e o Palhaço Mortadela — Agora é Sério, Mortadela. Deputado Federal 4507" fetchpriority="high">
+    </div>
+  </div>
+  <div class="scroll-hint">Role</div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat rv"><b class="gold-text" data-count="26">0</b><span>Anos de trajetória</span></div>
+    <div class="stat rv"><b class="gold-text" data-count="5">0</b><span>Vezes na Câmara de Vereadores</span></div>
+    <div class="stat rv"><b class="gold-text" data-count="4">0</b><span>Estados de atuação</span></div>
+    <div class="stat rv"><b class="gold-text" data-count="50" data-suffix="mil+">0</b><span>Crianças atendidas no Mortadela Fest</span></div>
+  </div>
+</section>
+
+<!-- ============ QUEM É ============ -->
+<section class="sec sec-alt" id="quem-e">
+  <div class="wrap">
+    <div class="bio-grid">
+      <div class="bio-photos rv">
+        <img class="main" src="assets/ariel-terno.jpg" alt="Ariel Brandão" loading="lazy">
+        <div class="badge">26<small>Anos</small></div>
+      </div>
+      <div class="rv">
+        <span class="eyebrow">Quem é</span>
+        <h2 class="sec-title gold-text">Ariel Brandão</h2>
+        <p class="lead">Empresário e artista, conhecido pelo personagem <b>Palhaço Mortadela</b>, com 26 anos de trajetória profissional no Rio Grande do Sul, Santa Catarina, Paraná e até no Mato Grosso.</p>
+        <p>Ao longo da carreira, construiu uma história marcada pelo empreendedorismo, pela arte, pelo entretenimento e pelo contato direto com o público. Sua atuação também está ligada ao comércio varejista, desenvolvendo experiência em atendimento, gestão, marketing, promoção comercial e relacionamento com clientes.</p>
+        <p>Como artista, consolidou o Palhaço Mortadela como personagem reconhecido no segmento de eventos, ações promocionais, entretenimento e animação.</p>
+
+        <div class="bio-card">
+          <h4>Biografia</h4>
+          <ul class="bio-list">
+            <li><b>Nome</b> Ariel Brandão</li>
+            <li><b>Profissão</b> Empresário e Artista</li>
+            <li><b>Nome artístico</b> Palhaço Mortadela</li>
+            <li><b>Estado civil</b> Casado</li>
+            <li><b>Filhos</b> Pai de uma filha</li>
+            <li><b>Religião</b> Evangélico</li>
+            <li><b>Formação</b> Ensino Superior em Marketing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAJETÓRIA ============ -->
+<section class="sec" id="trajetoria">
+  <div class="wrap">
+    <div class="rv" style="max-width:60ch">
+      <span class="eyebrow">Trajetória</span>
+      <h2 class="sec-title gold-text">Uma história de trabalho</h2>
+      <p class="lead">Experiência empresarial, atuação artística, conhecimento em marketing, vivência no comércio varejista e participação na vida pública.</p>
+    </div>
+
+    <div class="tl">
+      <div class="tl-item rv">
+        <div class="tl-dot"></div>
+        <div class="tl-year">O começo</div>
+        <p>Nasce o <strong>Palhaço Mortadela</strong> — personagem que se tornaria referência em eventos, ações promocionais e animação no Sul do país.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2004</div>
+        <p>Primeira edição do <strong>Mortadela Fest</strong>, festa beneficente no mês das crianças em São Leopoldo. Ao longo das edições, mais de <strong>50 mil crianças</strong> já foram atendidas.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-dot"></div>
+        <div class="tl-year">Comércio &amp; eventos</div>
+        <p>Atuação como <strong>empresário no comércio varejista</strong> e no setor de eventos, com experiência em atendimento, gestão, marketing e promoção comercial.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-dot"></div>
+        <div class="tl-year">Vida pública</div>
+        <p>Eleito <strong>suplente de vereador</strong>, assumiu uma cadeira na Câmara de Vereadores <strong>por cinco vezes</strong>, adquirindo experiência no funcionamento do Poder Legislativo, no atendimento à comunidade e na representação dos interesses da população.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-dot"></div>
+        <div class="tl-year">Formação</div>
+        <p><strong>Ensino Superior em Marketing</strong> — comunicação, gestão, estratégias de mercado, relacionamento com clientes e desenvolvimento de negócios.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-dot"></div>
+        <div class="tl-year">Agora</div>
+        <p>Candidato a <strong>Deputado Federal — 4507</strong>. Agora é sério, Mortadela. <strong>#ÉUsGuri</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDA PÚBLICA / EXPERIÊNCIA ============ -->
+<section class="sec sec-dark" id="experiencia">
+  <div class="wrap">
+    <div class="pub-grid">
+      <div class="rv">
+        <span class="eyebrow">Experiência</span>
+        <h2 class="sec-title gold-text">Na vida pública</h2>
+        <p>Ariel Brandão foi <b>suplente de vereador</b> e assumiu uma cadeira na Câmara de Vereadores por <b>cinco vezes</b>, adquirindo experiência no funcionamento do Poder Legislativo, no atendimento à comunidade e na representação dos interesses da população.</p>
+        <p>Essa vivência se soma à atuação profissional: gestão, marketing, promoção comercial, produção de eventos e, acima de tudo, o contato direto e diário com as pessoas.</p>
+      </div>
+      <div class="rv">
+        <img class="pub-photo" src="assets/ariel-camara.jpg" alt="Ariel Brandão em sessão na Câmara de Vereadores" loading="lazy">
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+        <h3>Poder Legislativo</h3>
+        <p>Cinco passagens pela Câmara de Vereadores, com conhecimento prático do processo legislativo.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg></div>
+        <h3>Empreendedorismo</h3>
+        <p>Empresário no comércio varejista e no setor de eventos, com gestão de equipes e operações.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5M4 21h16"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Marketing</h3>
+        <p>Formação superior e prática em comunicação, promoção comercial e relacionamento com clientes.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Contato com o povo</h3>
+        <p>26 anos de palco, rua e evento — ouvindo, atendendo e entendendo a realidade das famílias.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJETOS ============ -->
+<section class="sec sec-alt" id="projetos">
+  <div class="wrap">
+    <div class="rv" style="max-width:62ch">
+      <span class="eyebrow">Compromissos</span>
+      <h2 class="sec-title gold-text">Projetos</h2>
+      <p class="lead">As bandeiras que Ariel Brandão leva para o mandato.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+        <h3>Princípios da Família</h3>
+        <p>Lutar pelos princípios da família como base da sociedade.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v4M10 5h4M4 21V9l8-4 8 4v12M9 21v-5h6v5"/></svg></div>
+        <h3>Hospitais da Criança</h3>
+        <p>Ampliar o atendimento de saúde voltado às crianças e às suas famílias.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M10 5.2A3 3 0 0 1 15 7c0 2-2 2.6-2 4"/><circle cx="7" cy="16" r="3"/><path d="M13 19h6a2 2 0 0 0 2-2v-3M4 8V6a2 2 0 0 1 2-2"/></svg></div>
+        <h3>Hospitais Caramelos</h3>
+        <p>Atendimento veterinário público para animais abandonados e de famílias de baixa renda.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 11v5M9.5 13.5h5"/></svg></div>
+        <h3>Auxílio Empreendedor</h3>
+        <p>Apoio real a quem gera trabalho e renda: micro, pequeno e médio empreendedor.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10z"/><path d="M12 8v6M9 11h6"/></svg></div>
+        <h3>Auxílio Pandemia</h3>
+        <p>Amparo aos setores e às famílias mais atingidas em períodos de crise sanitária.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 17h20M4 17l3-7h10l3 7M8 10V7h8v3M12 17v4"/></svg></div>
+        <h3>Mais Diques e Casas de Bombas</h3>
+        <p>Investimento em prevenção de enchentes e proteção das nossas cidades.</p>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 7v6"/></svg></div>
+        <h3>Mais Cultura nas Escolas</h3>
+        <p>Arte, teatro e circo dentro da escola — cultura como ferramenta de educação.</p>
+      </article>
+      <article class="card rv" style="background:linear-gradient(165deg,rgba(232,163,61,.2),rgba(232,163,61,.06));border-color:rgba(232,163,61,.5)">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div>
+        <h3>Sua ideia aqui</h3>
+        <p>Tem uma proposta para a sua cidade? <a href="#some-se" style="color:var(--gold-200);font-weight:800;text-decoration:underline">Mande pra gente.</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORTADELA FEST ============ -->
+<section class="sec" id="fest">
+  <div class="wrap">
+    <div class="rv" style="max-width:66ch">
+      <span class="eyebrow">Desde 2004</span>
+      <h2 class="sec-title gold-text">Mortadela Fest</h2>
+      <p class="lead">Um dos maiores eventos do mês das crianças em São Leopoldo — festa beneficente realizada no Largo Rui Porto, ao lado do ginásio municipal.</p>
+      <p>Ao longo das edições, mais de <b>50 mil crianças</b> de diversos bairros de São Leopoldo e região já foram atendidas. É trabalho social feito com alegria, muito antes de qualquer campanha.</p>
+    </div>
+
+    <div class="gal">
+      <figure class="rv"><img src="assets/fest-1.jpg" alt="Distribuição de lanches no Mortadela Fest" loading="lazy"><figcaption>Mortadela Fest · mês das crianças</figcaption></figure>
+      <figure class="rv"><img src="assets/fest-2.jpg" alt="Bebidas geladas preparadas para as crianças no Mortadela Fest" loading="lazy"><figcaption>Preparação da festa</figcaption></figure>
+      <figure class="rv"><img src="assets/palco.jpg" alt="Palhaço Mortadela se apresentando no palco" loading="lazy"><figcaption>Palhaço Mortadela no palco</figcaption></figure>
+      <figure class="rv"><img src="assets/trofeu.jpg" alt="Ariel Brandão com troféu ao lado da família" loading="lazy"><figcaption>Apoio ao esporte</figcaption></figure>
+      <figure class="rv"><img src="assets/boxe.jpg" alt="Ariel Brandão com luvas de boxe em projeto esportivo" loading="lazy"><figcaption>Projetos com a juventude</figcaption></figure>
+      <figure class="rv"><img src="assets/dupla.jpg" alt="Ariel Brandão e o Palhaço Mortadela" loading="lazy"><figcaption>Agora é sério, Mortadela</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO VOTAR ============ -->
+<section class="sec sec-dark" id="votar">
+  <div class="wrap">
+    <div class="urna-grid">
+      <div class="rv">
+        <span class="eyebrow">Simulador</span>
+        <h2 class="sec-title gold-text">Como votar 4507</h2>
+        <p class="lead">Treine agora. Digite <b>4-5-0-7</b> na urna ao lado, confira a foto e o nome, e aperte <b>CONFIRMA</b>.</p>
+        <p>No dia da eleição, o voto para <b>Deputado Federal</b> é o primeiro da urna. Digite os quatro números, confira se aparece <b>MORTADELA</b> na tela e confirme.</p>
+        <div class="hero-cta" style="margin-top:1.4rem">
+          <button class="btn btn-gold" id="autoType">Preencher automaticamente</button>
+          <a href="#some-se" class="btn btn-ghost">Quero ajudar</a>
+        </div>
+      </div>
+
+      <div class="rv">
+        <div class="urna" role="group" aria-label="Simulador de urna eletrônica">
+          <div class="urna-screen">
+            <div class="urna-ok" id="urnaOk">
+              <b>FIM</b>
+              <span>VOTO CONFIRMADO PARA</span>
+              <b style="font-size:1.15rem">ARIEL BRANDÃO 4507</b>
+              <span style="color:#1b6b3a">#ÉUsGuri</span>
+            </div>
+            <div class="ustop">
+              <div class="utitle">Deputado Federal</div>
+              <div class="ujust">JUSTIÇA<br>ELEITORAL</div>
+            </div>
+            <div class="urna-digits" id="digits" aria-live="polite">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <div class="urna-info">
+              <img class="ph" id="urnaPhoto" src="assets/ariel-terno.jpg" alt="" style="visibility:hidden">
+              <div class="meta" id="urnaMeta"></div>
+            </div>
+            <div class="urna-hint">Aperte a tecla:<br>VERDE para CONFIRMAR este voto<br>LARANJA para REINICIAR este voto</div>
+          </div>
+
+          <div class="urna-pad" id="pad">
+            <button type="button">1</button><button type="button">2</button><button type="button">3</button>
+            <button type="button">4</button><button type="button">5</button><button type="button">6</button>
+            <button type="button">7</button><button type="button">8</button><button type="button">9</button>
+            <button type="button" class="zero">0</button>
+          </div>
+          <div class="urna-actions">
+            <button type="button" class="u-branco" id="btnBranco">BRANCO</button>
+            <button type="button" class="u-corrige" id="btnCorrige">CORRIGE</button>
+            <button type="button" class="u-confirma" id="btnConfirma">CONFIRMA</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOME-SE ============ -->
+<section class="sec sec-alt" id="some-se">
+  <div class="wrap">
+    <div class="rv" style="max-width:62ch">
+      <span class="eyebrow">#ÉUsGuri</span>
+      <h2 class="sec-title gold-text">Some-se à campanha</h2>
+      <p class="lead">Deixe seu contato e receba as novidades, agenda de eventos e materiais para divulgar. Juntos somos mais fortes.</p>
+    </div>
+
+    <div class="form-wrap rv">
+      <form id="apoiadorForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-nome">Nome completo *</label>
+            <input id="f-nome" name="nome" type="text" placeholder="Seu nome" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="f-whats">WhatsApp *</label>
+            <input id="f-whats" name="whatsapp" type="tel" placeholder="(51) 90000-0000" required autocomplete="tel" inputmode="tel">
+          </div>
+          <div class="field">
+            <label for="f-cidade">Cidade *</label>
+            <input id="f-cidade" name="cidade" type="text" placeholder="Sua cidade" required autocomplete="address-level2">
+          </div>
+          <div class="field">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" name="email" type="email" placeholder="voce@email.com" autocomplete="email">
+          </div>
+          <div class="field full">
+            <label for="f-ajuda">Como quer ajudar?</label>
+            <select id="f-ajuda" name="ajuda">
+              <option value="Receber novidades">Só quero receber as novidades</option>
+              <option value="Divulgar nas redes">Divulgar nas redes sociais</option>
+              <option value="Divulgar material">Distribuir material na minha cidade</option>
+              <option value="Organizar encontro">Organizar um encontro no meu bairro</option>
+              <option value="Sou voluntário">Quero ser voluntário na campanha</option>
+              <option value="Tenho uma proposta">Tenho uma proposta / demanda</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="f-msg">Mensagem (opcional)</label>
+            <textarea id="f-msg" name="mensagem" placeholder="Conte sua ideia, demanda ou como quer participar"></textarea>
+          </div>
+        </div>
+        <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.7rem;align-items:center">
+          <button type="submit" class="btn btn-gold" id="submitBtn">Quero me somar</button>
+          <span class="form-note" style="margin:0">Seus dados são usados apenas para contato da campanha.</span>
+        </div>
+        <div class="form-msg" id="formMsg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="sec" id="contato">
+  <div class="wrap">
+    <div class="rv" style="max-width:58ch">
+      <span class="eyebrow">Fale com a gente</span>
+      <h2 class="sec-title gold-text">Contato</h2>
+      <p class="lead">A campanha é feita de gente. Chame no WhatsApp, siga nas redes e faça parte.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a class="contact-card rv" id="waCard" href="#" target="_blank" rel="noopener">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
+        <div><b>WhatsApp</b><span id="waLabel">Fale direto com a campanha</span></div>
+      </a>
+      <a class="contact-card rv" href="https://instagram.com/arielbrandao07" target="_blank" rel="noopener">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+        <div><b>Instagram</b><span>@arielbrandao07</span></div>
+      </a>
+      <a class="contact-card rv" href="https://facebook.com/arielbrandao07" target="_blank" rel="noopener">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H6v4h2v7h4v-7h3l1-4h-4V7.5A.5.5 0 0 1 12.5 7H15z"/></svg></div>
+        <div><b>Facebook</b><span>@arielbrandao07</span></div>
+      </a>
+      <a class="contact-card rv" id="mailCard" href="#">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-200)" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+        <div><b>E-mail</b><span id="mailLabel">Fale com a equipe</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <img class="foot-selo" src="assets/selo.jpg" alt="Ariel Brandão 4507">
+    <div class="foot-slog gold-text">Agora é sério, Mortadela</div>
+    <div style="font-size:.72rem;font-weight:900;letter-spacing:.24em;color:var(--gold-200)">DEPUTADO FEDERAL</div>
+    <div class="foot-num gold-text">4507</div>
+    <div style="font-size:.8rem;font-weight:800;letter-spacing:.1em;color:var(--cream-dim)">PSDB · Federação PSDB / Cidadania</div>
+
+    <div class="foot-social">
+      <a href="https://instagram.com/arielbrandao07" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      <a href="https://facebook.com/arielbrandao07" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H6v4h2v7h4v-7h3l1-4h-4V7.5A.5.5 0 0 1 12.5 7H15z"/></svg></a>
+      <a class="waFoot" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+    </div>
+
+    <p class="legal">
+      #ÉUsGuri · 26 anos de trabalho, experiência e dedicação ao público.<br>
+      <span id="legalCnpj"></span><br>
+      © <span id="year"></span> Ariel Brandão. Todos os direitos reservados.
+    </p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23z"/></svg>
+</a>
+
+<div class="lightbox" id="lightbox">
+  <button class="close" id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+/* ==========================================================
+   CONFIGURAÇÃO DA CAMPANHA — edite só este bloco
+   ========================================================== */
+const CONFIG = {
+  whatsapp: "5551999999999",            // DDI+DDD+número, só dígitos
+  whatsappLabel: "(51) 99999-9999",     // como aparece no site
+  email: "contato@arielbrandao07.com.br",
+  cnpj: "CNPJ: 68.504.340/0001-93",
+  // Backend do formulário (opcional). Deixe null para enviar via WhatsApp.
+  // Ex.: { url:"https://xxx.supabase.co/rest/v1/apoiadores", key:"anon-key" }
+  supabase: null
+};
+
+/* ---------- aplica config ---------- */
+const waBase = "https://wa.me/" + CONFIG.whatsapp;
+const waMsg  = encodeURIComponent("Olá! Vim pelo site e quero apoiar o Ariel Brandão 4507. #ÉUsGuri");
+document.getElementById('fab').href = waBase + "?text=" + waMsg;
+document.getElementById('waCard').href = waBase + "?text=" + waMsg;
+document.querySelectorAll('.waFoot').forEach(a => a.href = waBase + "?text=" + waMsg);
+document.getElementById('waLabel').textContent = CONFIG.whatsappLabel;
+document.getElementById('mailCard').href = "mailto:" + CONFIG.email;
+document.getElementById('mailLabel').textContent = CONFIG.email;
+document.getElementById('legalCnpj').textContent = CONFIG.cnpj;
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- nav ---------- */
+const nav = document.getElementById('nav');
+const burger = document.getElementById('burger');
+burger.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+});
+document.querySelectorAll('#navlinks a').forEach(a =>
+  a.addEventListener('click', () => { nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); })
+);
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 24);
+onScroll();
+window.addEventListener('scroll', onScroll, {passive:true});
+
+/* ---------- reveal ---------- */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, {threshold:.14, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i) => {
+  el.style.transitionDelay = (i % 4) * 70 + 'ms';
+  io.observe(el);
+});
+
+/* ---------- contadores ---------- */
+const counters = document.querySelectorAll('[data-count]');
+const cio = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, target = +el.dataset.count, suffix = el.dataset.suffix || '';
+    const dur = 1200, t0 = performance.now();
+    const tick = (t) => {
+      const p = Math.min((t - t0) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + (p === 1 ? (suffix ? ' ' + suffix : '') : '');
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    cio.unobserve(el);
+  });
+}, {threshold:.5});
+counters.forEach(c => cio.observe(c));
+
+/* ---------- galeria / lightbox ---------- */
+const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
+document.querySelectorAll('.gal figure').forEach(f => {
+  f.addEventListener('click', () => {
+    const img = f.querySelector('img');
+    lbImg.src = img.src; lbImg.alt = img.alt;
+    lb.classList.add('on'); document.body.style.overflow = 'hidden';
+  });
+});
+const closeLb = () => { lb.classList.remove('on'); document.body.style.overflow = ''; };
+document.getElementById('lbClose').addEventListener('click', closeLb);
+lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+/* ---------- urna ---------- */
+const NUMERO = '4507';
+const CANDIDATO = { nome:'ARIEL BRANDÃO', apelido:'MORTADELA', partido:'PSDB', foto:'assets/ariel-terno.jpg' };
+let buffer = '';
+const digitEls = document.querySelectorAll('#digits i');
+const urnaMeta = document.getElementById('urnaMeta');
+const urnaPhoto = document.getElementById('urnaPhoto');
+const urnaOk = document.getElementById('urnaOk');
+
+function renderUrna(){
+  digitEls.forEach((d,i) => {
+    d.textContent = buffer[i] || '';
+    d.classList.toggle('filled', !!buffer[i]);
+  });
+  if (buffer.length === 4){
+    if (buffer === NUMERO){
+      urnaPhoto.style.visibility = 'visible';
+      urnaPhoto.src = CANDIDATO.foto;
+      urnaMeta.innerHTML = '<b>' + CANDIDATO.apelido + '</b><span>Nome: ' + CANDIDATO.nome +
+        '<br>Partido: ' + CANDIDATO.partido + '<br>Deputado Federal</span>';
+    } else {
+      urnaPhoto.style.visibility = 'hidden';
+      urnaMeta.innerHTML = '<b style="color:#b23">NÚMERO ERRADO</b><span>O número do Ariel Brandão é <b>4507</b>.<br>Aperte LARANJA para corrigir.</span>';
+    }
+  } else {
+    urnaPhoto.style.visibility = 'hidden';
+    urnaMeta.innerHTML = '';
+  }
+}
+document.getElementById('pad').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  urnaOk.classList.remove('on');
+  if (buffer.length < 4) { buffer += b.textContent.trim(); renderUrna(); }
+});
+document.getElementById('btnCorrige').addEventListener('click', () => {
+  buffer = ''; urnaOk.classList.remove('on'); renderUrna();
+});
+document.getElementById('btnBranco').addEventListener('click', () => {
+  buffer = ''; renderUrna();
+  urnaMeta.innerHTML = '<b>VOTO EM BRANCO</b><span>Aperte LARANJA para corrigir e votar <b>4507</b>.</span>';
+  urnaPhoto.style.visibility = 'hidden';
+});
+document.getElementById('btnConfirma').addEventListener('click', () => {
+  if (buffer === NUMERO) { urnaOk.classList.add('on'); }
+  else if (buffer.length === 4) {
+    urnaMeta.innerHTML = '<b style="color:#b23">NÚMERO ERRADO</b><span>O número é <b>4507</b>. Aperte LARANJA.</span>';
+  } else {
+    urnaMeta.innerHTML = '<b>DIGITE O NÚMERO</b><span>São 4 dígitos: <b>4507</b>.</span>';
+  }
+});
+document.getElementById('autoType').addEventListener('click', () => {
+  buffer = ''; urnaOk.classList.remove('on'); renderUrna();
+  document.getElementById('votar').scrollIntoView({block:'center'});
+  NUMERO.split('').forEach((n,i) => setTimeout(() => { buffer += n; renderUrna(); }, 260 * (i+1)));
+  setTimeout(() => urnaOk.classList.add('on'), 260 * 5 + 350);
+});
+renderUrna();
+
+/* ---------- formulário ---------- */
+const form = document.getElementById('apoiadorForm');
+const formMsg = document.getElementById('formMsg');
+const submitBtn = document.getElementById('submitBtn');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  formMsg.className = 'form-msg';
+  const data = Object.fromEntries(new FormData(form).entries());
+
+  if (!data.nome.trim() || !data.whatsapp.trim() || !data.cidade.trim()) {
+    formMsg.textContent = 'Preencha nome, WhatsApp e cidade para continuar.';
+    formMsg.className = 'form-msg err';
+    return;
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Enviando...';
+
+  try {
+    if (CONFIG.supabase && CONFIG.supabase.url) {
+      const res = await fetch(CONFIG.supabase.url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': CONFIG.supabase.key,
+          'Authorization': 'Bearer ' + CONFIG.supabase.key,
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify({
+          nome: data.nome, whatsapp: data.whatsapp, cidade: data.cidade,
+          email: data.email || null, ajuda: data.ajuda, mensagem: data.mensagem || null
+        })
+      });
+      if (!res.ok) throw new Error('http ' + res.status);
+      formMsg.textContent = 'Cadastro recebido! Em breve a equipe entra em contato. Obrigado, #ÉUsGuri!';
+      formMsg.className = 'form-msg ok';
+      form.reset();
+    } else {
+      const texto =
+        '*Quero me somar à campanha — Ariel Brandão 4507*%0A%0A' +
+        '*Nome:* ' + encodeURIComponent(data.nome) + '%0A' +
+        '*WhatsApp:* ' + encodeURIComponent(data.whatsapp) + '%0A' +
+        '*Cidade:* ' + encodeURIComponent(data.cidade) + '%0A' +
+        (data.email ? '*E-mail:* ' + encodeURIComponent(data.email) + '%0A' : '') +
+        '*Como quer ajudar:* ' + encodeURIComponent(data.ajuda) + '%0A' +
+        (data.mensagem ? '*Mensagem:* ' + encodeURIComponent(data.mensagem) : '');
+      window.open(waBase + '?text=' + texto, '_blank', 'noopener');
+      formMsg.textContent = 'Abrimos o WhatsApp com seus dados. É só apertar enviar!';
+      formMsg.className = 'form-msg ok';
+    }
+  } catch (err) {
+    formMsg.textContent = 'Não conseguimos enviar agora. Chame direto no WhatsApp que a gente resolve.';
+    formMsg.className = 'form-msg err';
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Quero me somar';
+  }
+});
+
+/* ---------- máscara simples de telefone ---------- */
+document.getElementById('f-whats').addEventListener('input', function(){
+  let v = this.value.replace(/\D/g,'').slice(0,11);
+  if (v.length > 6)      v = '(' + v.slice(0,2) + ') ' + v.slice(2,7) + '-' + v.slice(7);
+  else if (v.length > 2) v = '(' + v.slice(0,2) + ') ' + v.slice(2);
+  else if (v.length > 0) v = '(' + v;
+  this.value = v;
+});
+</script>
+</body>
+</html>
